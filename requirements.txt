@@ -1,5 +1,5 @@
 # Exact versions so every machine (and CI) runs the same stack.
-robotframework==7.5
+robotframework==7.5.1
 robotframework-seleniumlibrary==6.9.0
 robotframework-requests==0.9.7
 
@@ -7,4 +7,4 @@ robotframework-requests==0.9.7
 robotframework-pabot==5.2.2
 
 # Linter for .robot/.resource files (config in pyproject.toml).
-robotframework-robocop==9.1.2
+robotframework-robocop==9.4.0
